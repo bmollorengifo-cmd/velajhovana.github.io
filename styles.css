@@ -1,0 +1,666 @@
+header {
+    background-color: #f4f4f0; /* Fondo claro */
+    color: #333; /* Color de texto oscuro */
+    padding: 10px 0;
+    border-bottom: 5px solid #007acc; /* Línea decorativa azul */
+    text-align: center; /* Centra el contenido */
+}
+
+/* Estilos para el Logo */
+.logo {
+    width: 80px; /* Tamaño del logo */
+    height: auto;
+    display: block; /* Para centrarlo correctamente */
+    margin: 0 auto 10px;
+}
+
+/* Estilos para el Título Principal */
+header h1 {
+    font-size: 2em;
+    color: #004d80; /* Azul oscuro */
+    margin: 5px 0 5px;
+}
+
+/* Estilos para el Lema/Subtítulo */
+.lema {
+    font-style: italic;
+    color: #666;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* --- Estilos para la Etiqueta MAIN --- */
+main {
+    padding: 30px 20px;
+    max-width: 1200px;
+    margin: 0 auto; /* Centra el contenido principal */
+}
+
+/* --- Estilos para la Sección de Bienvenida --- */
+.bienvenida {
+    background-color: #e6f7ff; /* Tono azul claro */
+    padding: 40px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.bienvenida h2 {
+    color: #004d80;
+    margin-top: 0;
+}
+
+.boton-principal {
+    display: inline-block;
+    background-color: #28a745; /* Verde para acción */
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+.boton-principal:hover {
+    background-color: #1e7e34;
+}
+
+/* --- Estilos para la Sección de Servicios Principales --- */
+.servicios-principales h3 {
+    text-align: center;
+    color: #007acc;
+    margin-bottom: 30px;
+    font-size: 1.8em;
+}
+
+.contenedor-tarjetas {
+    display: flex; /* Permite colocar las tarjetas en una fila */
+    gap: 20px; /* Espacio entre las tarjetas */
+    justify-content: space-around; /* Distribuye el espacio */
+    flex-wrap: wrap; /* Permite que las tarjetas bajen en pantallas pequeñas */
+}
+
+.tarjeta-servicio {
+    flex: 1; /* Ocupa el mismo espacio que sus hermanas */
+    min-width: 280px; /* Asegura un ancho mínimo en dispositivos pequeños */
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.tarjeta-servicio:hover {
+    transform: translateY(-5px); /* Pequeño efecto al pasar el ratón */
+}
+
+.tarjeta-servicio h4 {
+    color: #333;
+    margin-top: 10px;
+}
+
+.icono-sacramentos, .icono-caridad, .icono-grupos {
+    font-size: 3em; /* Iconos grandes */
+    color: #007acc; /* Color de acento */
+    line-height: 1;
+}
+
+.enlace-tarjeta {
+    display: block;
+    margin-top: 15px;
+    color: #007acc;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* --- Estilos para la Sección de Eventos --- */
+.eventos {
+    margin-top: 50px;
+    padding: 30px;
+    background-color: #f0f0f5;
+    border-radius: 8px;
+}
+
+.lista-eventos {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-eventos li {
+    padding: 8px 0;
+    border-bottom: 1px dashed #ccc;
+    text-align: left;
+}
+
+.lista-eventos li:last-child {
+    border-bottom: none;
+}
+
+.enlace-secundario {
+    display: inline-block;
+    margin-top: 15px;
+    color: #333;
+    text-decoration: underline;
+}
+/* 1. CONFIGURACIÓN GLOBAL Y FUENTES */
+body {
+    font-family: 'Georgia', serif; /* Fuente tradicional, fácil de leer */
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8; /* Fondo muy claro */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 2. ENCABEZADO (HEADER) */
+header {
+    background-color: #004080; /* Azul oscuro, solemne (Marina) */
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 1.1em;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+.logo {
+    font-size: 3em;
+    margin-bottom: 10px;
+    /* Estilo para el icono si usas un emoji o imagen */
+}
+
+/* 3. CONTENEDOR PRINCIPAL Y SECCIONES */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 40px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    color: #8b4513; /* Marrón/Sepia, tono cálido */
+    text-align: center;
+    border-bottom: 3px solid #ffcc00; /* Línea dorada */
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+/* 4. DISEÑO DE LAS TARJETAS DE CURSOS (GRID) */
+.cursos-grid {
+    display: grid;
+    /* Muestra 2 columnas si el espacio lo permite, sino 1 */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.curso-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #fffaf0; /* Color crema suave */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex; /* Para forzar el botón al final */
+    flex-direction: column;
+}
+
+.curso-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.curso-card h3 {
+    color: #004080;
+    margin-top: 0;
+    font-size: 1.5em;
+    padding-bottom: 5px;
+}
+
+.curso-card p {
+    flex-grow: 1; /* Permite que el párrafo ocupe el espacio antes de la lista */
+}
+
+/* 5. ESTILO DE LISTA DE DETALLES (Horario, Duración) */
+.curso-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 20px 0;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+
+.curso-card li {
+    padding: 4px 0;
+    font-size: 0.95em;
+}
+
+.curso-card li strong {
+    font-weight: bold;
+    color: #555;
+}
+
+/* 6. BOTONES DE INSCRIPCIÓN */
+.btn-inscripcion {
+    display: block;
+    background-color: #28a745; /* Verde, color de vida y acción */
+    color: white;
+    text-align: center;
+    padding: 12px 15px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: auto; /* Empuja el botón al final de la tarjeta */
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-inscripcion:hover {
+    background-color: #1e7e34;
+}
+
+/* 7. CONTACTO (Área de Inscripción/Contacto) */
+.contacto-area {
+    text-align: center;
+    background-color: #f0f8ff; /* Azul muy pálido, celestial */
+    border: 1px solid #b3d9ff;
+    padding: 30px;
+}
+
+.contacto-area address {
+    font-style: normal;
+    font-size: 1.1em;
+    margin-top: 15px;
+}
+
+.contacto-area a {
+    color: #004080;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contacto-area a:hover {
+    text-decoration: underline;
+}
+
+/* 8. PIE DE PÁGINA (FOOTER) */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: #ccc;
+    font-size: 0.85em;
+    margin-top: 40px;
+}
+/* 1. ESTILOS GLOBALES Y FUENTES */
+body {
+    font-family: 'Montserrat', sans-serif; /* Fuente moderna y clara */
+    margin: 0;
+    padding: 0;
+    background-color: #e0f7fa; /* Fondo azul claro y suave */
+    color: #2c3e50; /* Color de texto oscuro */
+    line-height: 1.6;
+}
+
+/* 2. ENCABEZADO (HEADER) */
+header {
+    background: linear-gradient(135deg, #00b0ff, #0056b3); /* Gradiente de azul */
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    font-size: 2.8em;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+/* 3. CONTENIDO PRINCIPAL Y SECCIONES */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #0077b6; /* Azul medio */
+    margin-bottom: 30px;
+    font-size: 2em;
+    border-bottom: 2px solid #ffaa00; /* Línea de color de acento */
+    padding-bottom: 10px;
+}
+
+/* 4. DISEÑO DE LAS TARJETAS (GRID) */
+.frases-grid {
+    display: grid;
+    /* Crea un diseño de 3 columnas si hay espacio, sino se ajusta */
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.frase-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border-left: 8px solid; /* Usado para colorizar según la clase */
+    min-height: 180px; /* Altura mínima para uniformidad */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Efecto al pasar el ratón: se levanta y se hace más grande */
+.frase-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.frase-card .cita {
+    font-size: 1.5em;
+    font-weight: bold;
+    font-style: italic;
+    margin: 0 0 10px 0;
+    text-align: center;
+}
+
+.frase-card .autor {
+    font-size: 1em;
+    text-align: right;
+    color: #7f8c8d;
+    margin-top: auto; /* Empuja el autor al final */
+}
+
+/* Colores temáticos para cada tarjeta */
+.focus { border-left-color: #e67e22; } /* Naranja */
+.accion { border-left-color: #27ae60; } /* Verde */
+.actitud { border-left-color: #8e44ad; } /* Púrpura */
+
+
+/* 5. SECCIÓN DE LLAMADA A LA ACCIÓN */
+#llamada-accion {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #fff8e1; /* Amarillo pálido */
+    border-radius: 10px;
+    margin-top: 40px;
+    border: 1px dashed #ffd54f;
+}
+
+#llamada-accion p {
+    font-size: 1.3em;
+    margin-bottom: 20px;
+}
+
+.btn-mas-frases {
+    display: inline-block;
+    background-color: #ffaa00; /* Naranja/Amarillo brillante */
+    color: #2c3e50;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 50px; /* Botón redondeado */
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+}
+
+.btn-mas-frases:hover {
+    background-color: #e69100;
+}
+
+/* 6. PIE DE PÁGINA */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #34495e; /* Azul grisáceo oscuro */
+    color: #ecf0f1;
+    font-size: 0.9em;
+    margin-top: 40px;
+}
+/* 1. ESTILOS BASE */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #1e8449; /* Verde fuerte */
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    color: #1a5276; /* Azul oscuro */
+    border-bottom: 2px solid #2ecc71; /* Verde de acento */
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* 2. ESTILO DEL VIDEO */
+
+.video-container {
+    max-width: 800px; /* Limita el ancho del video */
+    margin: 0 auto 50px auto;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden; /* Asegura que el borde redondeado se aplique al video */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Aplica un borde redondeado al elemento de video */
+.video-container video {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* 3. ESTILOS DE LA GALERÍA DE IMÁGENES (GRID) */
+
+.image-grid {
+    display: grid;
+    /* Cuadrícula responsiva: 
+       Crea tantas columnas de 300px como sea posible
+    */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.image-item {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    text-align: center;
+}
+
+.image-item:hover {
+    transform: translateY(-5px); /* Efecto de elevación al pasar el ratón */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilo para la imagen dentro de la tarjeta */
+.image-item img {
+    width: 100%;
+    height: 200px; /* Altura fija para uniformidad */
+    object-fit: cover; /* Recorta la imagen para cubrir el área sin distorsionar */
+    display: block;
+}
+
+.image-item p {
+    margin: 10px 0;
+    padding: 0 10px 10px 10px;
+    font-weight: bold;
+    color: #1e8449;
+}
+
+/* 4. PIE DE PÁGINA */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: #ccc;
+    font-size: 0.9em;
+    margin-top: 40px;
+}
+/* 1. ESTILOS BASE Y TIPOGRAFÍA */
+body {
+    font-family: 'Times New Roman', serif; /* Fuente más tradicional */
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7;
+    color: #444;
+}
+
+/* 2. ENCABEZADO */
+header {
+    background-color: #5d6d7e; /* Gris azulado formal */
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.2em;
+    margin: 0;
+}
+
+/* 3. CONTENIDO PRINCIPAL */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: flex; /* Usamos flexbox para la lista y el visualizador */
+    gap: 30px;
+}
+
+section {
+    padding: 20px;
+    background-color: white;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* 4. LISTA DE HOJAS DOMINICALES */
+#lista-hojas {
+    flex: 0 0 300px; /* Ancho fijo para la lista */
+    max-height: 800px; /* Limita la altura de la sección */
+    overflow-y: auto; /* Permite scroll si hay muchas hojas */
+}
+
+#lista-hojas h2 {
+    color: #4a6c9a;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    margin-top: 0;
+    font-size: 1.5em;
+}
+
+.hojas-list {
+    list-style: none;
+    padding: 0;
+}
+
+.hojas-list li {
+    margin-bottom: 8px;
+}
+
+.hojas-list a {
+    display: block;
+    text-decoration: none;
+    color: #333;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #eee;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.hojas-list a:hover {
+    background-color: #e6f0ff;
+    border-color: #a4c4f0;
+    font-weight: bold;
+}
+
+/* 5. VISUALIZADOR DE PDF */
+#pdf-viewer {
+    flex-grow: 1; /* Ocupa el resto del espacio */
+}
+
+.pdf-container {
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 10px;
+    background-color: #f9f9f9;
+}
+
+.pdf-container iframe {
+    width: 100%;
+    height: 600px; /* Altura del visualizador del PDF */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.descarga-link a {
+    display: inline-block;
+    background-color: #4a6c9a;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.descarga-link a:hover {
+    background-color: #385786;
+}
+
+/* 6. PIE DE PÁGINA */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #eee;
+    color: #777;
+    font-size: 0.85em;
+    margin-top: 30px;
+}
